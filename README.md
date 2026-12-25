@@ -2,6 +2,21 @@
 
 A Python networking project that decodes Ethernet frames one header at a time. During a live capture, it prints MAC addresses, follows IPv4 packets into their TCP, UDP, or ICMP headers, and keeps a running count of each protocol. When the capture ends, it writes a traffic report and offers three ways to visualize the protocol mix.
 
+## Sample traffic report
+
+This offline example feeds 40 synthetic Ethernet frames through the sniffer. The percentage chart is the program’s own output (menu option 2). The two ARP frames appear under **Other**.
+
+![Protocol distribution of 40 synthetic frames: TCP 60%, UDP 25%, ICMP 10%, Other 5%.](examples/protocol-distribution.png)
+
+```text
+Total Packets Captured: 40
+TCP Packets: 24, UDP Packets: 10, ICMP Packets: 4, Other: 2
+```
+
+The 38 IPv4 packets ranged from **28 to 64 bytes** and averaged **47.58 bytes**. The busiest source, `192.0.2.10`, sent 19. The port summary counted 24 TCP packets involving port 80 and 10 UDP packets involving port 53, including traffic in both directions.
+
+[View the full sample report](examples/report.txt)
+
 ## Decode one packet
 
 A ping request makes a useful first example. The IPv4 header tells you **where** the packet is going, while the ICMP header tells you **what** it is asking for. You can see both by passing a synthetic frame to the same decoder functions used during live capture.

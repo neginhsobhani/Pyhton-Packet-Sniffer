@@ -1,0 +1,32 @@
+Packet Protocol Report : ------------------------------
+
+Total Packets Captured: 40
+TCP Packets: 24, UDP Packets: 10, ICMP Packets: 4, Other: 2
+
+Packet Length Report :
+ ------------------------------
+Source: 192.0.2.10   | 19 packets
+Source: 198.51.100.20   | 14 packets
+Source: 203.0.113.53   | 5 packets
+
+Packet Length Report : 
+------------------------------
+
+Maximum packet length: 64, Minimum packet length: 28, Average packet length: 47.578947368421055
+
+Packet Fragmentation Report :
+------------------------------
+
+Number of fragmented packets: 0
+
+Extra Report : 
+------------------------------
+The number of HTTP requests: 24
+The number of DNS requests: 10
+
+Port Usage Report : 
+------------------------------
+Port: 80   | 24 packets
+Port: 49160   | 24 packets
+Port: 53   | 10 packets
+Port: 50001   | 10 packets
