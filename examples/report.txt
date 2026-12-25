@@ -1,4 +1,5 @@
-Packet Protocol Report : ------------------------------
+Packet Protocol Report : 
+------------------------------
 
 Total Packets Captured: 40
 TCP Packets: 24, UDP Packets: 10, ICMP Packets: 4, Other: 2
